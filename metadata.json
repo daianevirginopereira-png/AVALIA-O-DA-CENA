@@ -1,6 +1,6 @@
 {
-  "name": "Acompanhamento da Cena dos Óculos",
-  "description": "Sistema de acompanhamento emocional de múltiplos modelos clínicos com relatórios e prontuários formatados e acompanhamento intuitivo.",
+  "name": "Evolução Terapêutica",
+  "description": "Uma plataforma intuitiva para acompanhamento da evolução emocional e progresso terapêutico.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
